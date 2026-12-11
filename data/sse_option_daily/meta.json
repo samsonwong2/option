@@ -1,0 +1,63 @@
+{
+  "window": {
+    "start": "2023-06-05",
+    "end": "2026-11-27"
+  },
+  "trading_days": 845,
+  "collected_at": "2026-11-28T17:10:37+08:00",
+  "counts": {
+    "588000": {
+      "greeks.csv": 95262,
+      "daily_stats.csv": 845,
+      "underlying_daily.csv": 845,
+      "daily_bars.csv": 94757,
+      "contracts.csv": 1446
+    },
+    "588080": {
+      "greeks.csv": 97906,
+      "daily_stats.csv": 845,
+      "underlying_daily.csv": 845,
+      "daily_bars.csv": 92131,
+      "contracts.csv": 1514
+    },
+    "510050": {
+      "greeks.csv": 105304,
+      "daily_stats.csv": 845,
+      "underlying_daily.csv": 845
+    },
+    "510300": {
+      "greeks.csv": 100214,
+      "daily_stats.csv": 845,
+      "underlying_daily.csv": 845
+    },
+    "510500": {
+      "greeks.csv": 106914,
+      "daily_stats.csv": 845,
+      "underlying_daily.csv": 845
+    }
+  },
+  "bar_sources": {
+    "588000": {
+      "sse_dayk": 94757
+    },
+    "588080": {
+      "sse_dayk": 92131
+    }
+  },
+  "sina_volume_column": "未使用",
+  "zero_iv_rows": {
+    "588000": 12694,
+    "588080": 13055,
+    "510050": 7023,
+    "510300": 12433,
+    "510500": 18492
+  },
+  "failures": [],
+  "sample_check": "passed",
+  "notes": [
+    "成交额：合约日线为元，日统计为万元，ETF 日线为源接口原单位。",
+    "隐含波动率为 0 的行保留。",
+    "平价计算未扣分红和融资。",
+    "510050、510300、510500 没有合约日线。"
+  ]
+}
